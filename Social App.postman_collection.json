@@ -1,0 +1,1306 @@
+{
+	"info": {
+		"_postman_id": "a0e462e6-db88-4bc4-b369-376ed33104f4",
+		"name": "Social App",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "33817260"
+	},
+	"item": [
+		{
+			"name": "user",
+			"item": [
+				{
+					"name": "profile",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/user/profile",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"profile"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "admin dashboard",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/user/profile/admin/dashboard",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"profile",
+								"admin",
+								"dashboard"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view profile",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/user/profile/6796b8b5b24e21e8cf935622",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"profile",
+								"6796b8b5b24e21e8cf935622"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "enable two step verification",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"oldPassword\":\"5asd4fadf\",\r\n    \"password\":\"sA3aa\",\r\n    \"confirmPassword\":\"sA3aa\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/user/enableTwoStepVerification",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"enableTwoStepVerification"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update two step verification",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"code\":\"8422\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/user/updateTwoStepVerification",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"updateTwoStepVerification"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "block users",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"sadf@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/user/blockUsers",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"blockUsers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "upload Local image",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/images (1).jpeg"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/user/profile/local/image",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"profile",
+								"local",
+								"image"
+							],
+							"query": [
+								{
+									"key": "authentication",
+									"value": "{{token}}",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "upload Cloud Image",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/user/profile/local/image",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"user",
+								"profile",
+								"local",
+								"image"
+							],
+							"query": [
+								{
+									"key": "authentication",
+									"value": "{{token}}",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "confirm email",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abdoamircan@gmail.com\",\r\n    \"otp\":\"0016\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/confirmEmail",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"confirmEmail"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "resend otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abdoamircan@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/resendOtp",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"resendOtp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abdoamircan@gmail.com\",\r\n    \"password\":\"5asd4fadf\"\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/login",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abdoamircan@gmail.com\",\r\n    \"otp\":\"1916\"\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/verifyOtp",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"verifyOtp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login With Gmail",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idToken\":\"9abf12cd8eb40135d7026faeebe3240b467b232256291380c7eb543b28bc60eb|41ee7f374e25b7e490fb29627ff9818fb98a7fa5a3f3b0ff2cfe4b723711e371\"\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/loginWithGmail",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"loginWithGmail"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "signup",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\":\"abdullah\",\r\n    \"email\":\"abdoamircan@gmail.com\",\r\n    \"password\":\"5asd4fadf\",\r\n    \"confirmPassword\":\"5asd4fadf\"\r\n   \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/signup",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"signup"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "refresh token",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/refreshToken",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"refreshToken"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "forget password",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abdoamircan@gmail.com\"\r\n   \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/forgetPassword",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"forgetPassword"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reset password",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abdoamircan@gmail.com\",\r\n    \"password\":\"a1970A2a\",\r\n    \"confirmPassword\":\"a1970A2a\",\r\n    \"code\":\"3539\"\r\n   \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/auth/resetPassword",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"auth",
+								"resetPassword"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Post",
+			"item": [
+				{
+					"name": "create post",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio new post",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all posts",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio new post",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all public posts for user",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio new post",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/getPublicPosts",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"getPublicPosts"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all public posts for user friends",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio new post",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/userFriendsPublicPosts",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"userFriendsPublicPosts"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all public posts for Specific users",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/post/postsForSpecificUsers",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"postsForSpecificUsers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "undo post",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio new post",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/undopost/67a77b90533ff7097a430697",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"undopost",
+								"67a77b90533ff7097a430697"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "archive post",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio new post",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/archivePost/67a77b90533ff7097a430697",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"archivePost",
+								"67a77b90533ff7097a430697"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update post",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio updated",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/67a63d3cf5fe0814acccaa20",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a63d3cf5fe0814acccaa20"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "freeze post",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio updated",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/67a63d3cf5fe0814acccaa20",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a63d3cf5fe0814acccaa20"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "restore post",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "bio",
+									"value": "the bio updated",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/A5/Pictures/download.jpeg",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/restore/67a5218ae39d92192d8fc083",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"restore",
+								"67a5218ae39d92192d8fc083"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "likeAndUnlike",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"action\":\"unlike\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/post/67a26a9e82fe08f4165a3b6e/likeAndUnlikePost",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a26a9e82fe08f4165a3b6e",
+								"likeAndUnlikePost"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "comment",
+			"item": [
+				{
+					"name": "get all comments",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "content",
+									"value": "the bio new post",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": [
+										"/C:/Users/A5/Pictures/download.jpeg",
+										"/C:/Users/A5/Pictures/download.jpeg"
+									],
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/67a63d3cf5fe0814acccaa20/comment",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a63d3cf5fe0814acccaa20",
+								"comment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create comment",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "content",
+									"value": "the bio new post",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": [
+										"/C:/Users/A5/Pictures/download.jpeg",
+										"/C:/Users/A5/Pictures/download.jpeg"
+									],
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/67a63d3cf5fe0814acccaa20/comment/67a63ded1512f63b32128dfe",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a63d3cf5fe0814acccaa20",
+								"comment",
+								"67a63ded1512f63b32128dfe"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update comment",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "content",
+									"value": "this is the new updated content\n",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": [
+										"/C:/Users/A5/Pictures/download.jpeg",
+										"/C:/Users/A5/Pictures/download.jpeg"
+									]
+								}
+							]
+						},
+						"url": {
+							"raw": "{{start}}/post/67a5218ae39d92192d8fc083/comment/67a5c6dcb8aa2162a160c5c8",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a5218ae39d92192d8fc083",
+								"comment",
+								"67a5c6dcb8aa2162a160c5c8"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "likeAndUnlike",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"action\":\"unlike\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/post/67a26a9e82fe08f4165a3b6e/comment/67a5c6dcb8aa2162a160c5c8/likeAndUnlikeComment",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a26a9e82fe08f4165a3b6e",
+								"comment",
+								"67a5c6dcb8aa2162a160c5c8",
+								"likeAndUnlikeComment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Un freeze Comment",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/post/67a5218ae39d92192d8fc083/comment/67a5c6dcb8aa2162a160c5c8/unFreezeComment",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a5218ae39d92192d8fc083",
+								"comment",
+								"67a5c6dcb8aa2162a160c5c8",
+								"unFreezeComment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "freeze Comment",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{start}}/post/67a5218ae39d92192d8fc083/comment/67a5c6dcb8aa2162a160c5c8/freezeComment",
+							"host": [
+								"{{start}}"
+							],
+							"path": [
+								"post",
+								"67a5218ae39d92192d8fc083",
+								"comment",
+								"67a5c6dcb8aa2162a160c5c8",
+								"freezeComment"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

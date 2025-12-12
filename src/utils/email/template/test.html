@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Styled List Example</title>
+    <style>
+      /* General body styling */
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+        padding: 20px;
+      }
+
+      /* Styling for the unordered list */
+      ul {
+        list-style-type: none; /* Remove default bullets */
+        padding: 0;
+      }
+
+      /* Styling for each list item */
+      li {
+        background-color: #fff;
+        margin: 10px 0;
+        padding: 15px;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        transition: background-color 0.3s ease;
+      }
+
+      /* Hover effect for list items */
+      li:hover {
+        background-color: #f9f9f9;
+      }
+
+      /* Styling for the list item text */
+      li span {
+        font-weight: bold;
+        color: #007bff;
+      }
+
+      /* Optional: Add a custom bullet using a pseudo-element */
+      li::before {
+        content: "•";
+        color: #007bff;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Your Profile have been visted by</h1>
+
+    <ul>
+      <li><span>Item 1:</span> This is the first item in the list.</li>
+      <li><span>Item 2:</span> This is the second item in the list.</li>
+      <li><span>Item 3:</span> This is the third item in the list.</li>
+      <li><span>Item 4:</span> This is the fourth item in the list.</li>
+      <li><span>Item 5:</span> This is the fifth item in the list.</li>
+    </ul>
+  </body>
+</html>
